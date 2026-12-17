@@ -1,0 +1,110 @@
+{
+  "models\\q_seed123_alpha0.01.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.01,
+    "gamma": 0.95
+  },
+  "models\\q_seed123_alpha0.1.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.1,
+    "gamma": 0.95
+  },
+  "models\\q_seed123_alpha0.5.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.5,
+    "gamma": 0.95
+  },
+  "models\\q_seed42_alpha0.01.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.01,
+    "gamma": 0.95
+  },
+  "models\\q_seed42_alpha0.1.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.1,
+    "gamma": 0.95
+  },
+  "models\\q_seed42_alpha0.5.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.5,
+    "gamma": 0.95
+  },
+  "models\\q_seed456_alpha0.01.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.01,
+    "gamma": 0.95
+  },
+  "models\\q_seed456_alpha0.1.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.1,
+    "gamma": 0.95
+  },
+  "models\\q_seed456_alpha0.5.npz": {
+    "shape": [
+      730,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.5,
+    "gamma": 0.95
+  },
+  "models\\improved\\q_seed123_alpha0.1.npz": {
+    "shape": [
+      1226,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.1,
+    "gamma": 0.9
+  },
+  "models\\improved\\q_seed42_alpha0.1.npz": {
+    "shape": [
+      1226,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.1,
+    "gamma": 0.9
+  },
+  "models\\improved\\q_seed456_alpha0.1.npz": {
+    "shape": [
+      1226,
+      5
+    ],
+    "finite": true,
+    "alpha": 0.1,
+    "gamma": 0.9
+  }
+}

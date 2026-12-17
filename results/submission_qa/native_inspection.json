@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "native_window_launched": true,
+  "exit_code": 0,
+  "command": "python demo.py --autostart --pattern circular --frames 180 --screenshot results/submission_qa/native_application.png",
+  "screenshot": "results/submission_qa/native_application.png",
+  "sha256": "ffbe1e52033445264bf1afb124ba80e7b71932735c02076916e220970ea17ec9",
+  "inspected": [
+    "readable controls and typography",
+    "single camera feed plus human simulator overview",
+    "HSV bounding box and crosshair",
+    "actual live metrics and error graph",
+    "movement direction indicator"
+  ],
+  "note": "Actual Pygame window executed on Windows. Other OS desktops were not executed."
+}

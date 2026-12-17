@@ -1,0 +1,4 @@
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"pos": [586, 38], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"pos": [773, 35], "button": 1, "touch": false, "window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}

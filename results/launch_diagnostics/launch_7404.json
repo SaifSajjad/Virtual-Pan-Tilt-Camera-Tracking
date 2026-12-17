@@ -1,0 +1,32 @@
+{
+  "ui_build": "STITCH_SPLIT_VISION_HUD",
+  "executable": "C:\\Users\\jamsh\\Documents\\ChatGPT\\RL project\\.venv311\\Scripts\\python.exe",
+  "entry_point": "C:\\Users\\jamsh\\Documents\\ChatGPT\\RL project\\demo.py",
+  "project_root": "C:\\Users\\jamsh\\Documents\\ChatGPT\\RL project",
+  "working_directory": "C:\\Users\\jamsh\\Documents\\ChatGPT\\RL project",
+  "ui_module": "C:\\Users\\jamsh\\Documents\\ChatGPT\\RL project\\dashboard_app.py",
+  "renderer": "C:\\Users\\jamsh\\Documents\\ChatGPT\\RL project\\dashboard_renderer.py",
+  "forwarded_from": null,
+  "process_id": 7404,
+  "native_driver": "dummy",
+  "client_size": [
+    1440,
+    900
+  ],
+  "desktop": {
+    "monitor": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "work": [
+      0,
+      0,
+      1920,
+      1008
+    ],
+    "dpi": 144
+  },
+  "started_utc": "2026-12-17T10:07:57.327318+00:00"
+}

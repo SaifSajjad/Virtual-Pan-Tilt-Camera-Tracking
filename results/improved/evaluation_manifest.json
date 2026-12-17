@@ -1,0 +1,260 @@
+{
+  "trajectories": [
+    {
+      "pattern": "slow",
+      "seed": 2000000,
+      "sha256": "0cc3afadf9c1545968b3a970ba2adce31e9fd2cd4ef99066edefb0ceeb03e765"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000001,
+      "sha256": "ecbf0c7c3de8e13f7d6f4beb9e85a63a04890bc17334093634767499b063e340"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000002,
+      "sha256": "567653b0f152f527a6e56f242059a83640c57c2d140ac9740f2e5c3e35b89c70"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000003,
+      "sha256": "96b7492e8ea9f35235cd3e6de8970cbd8a13cfff2d207faf4dcf1b8e9b92fc50"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000004,
+      "sha256": "ce27a96540880537c46b579f4f2fae3ef5aedbed8e50fa5f8830cf3c11af786f"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000005,
+      "sha256": "3c89703a9d0cc7890f1e3764ba4d8e9aad58350772290e2015c34c8ef35b25ba"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000006,
+      "sha256": "7d1e0b88f3c840c6180d554136d8440ffdf7194948424cd5a35f3999c768ad00"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000007,
+      "sha256": "b5c41318dd7968e549461e0e418aaa985b9a883817d44820f8025742fd7735ec"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000008,
+      "sha256": "374f0aec4dada4d6d42fa31e817cf5de5eb6381bb0778ac297b944e05b459fd1"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000009,
+      "sha256": "157137501b23d2d4505743dc70802e7b7ea73785f46631fc4472e88a2c1dd572"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000010,
+      "sha256": "f5756c117799f7a9e607b8597fef95fe0251ef00ccbcf9ca39737b01b67d6c59"
+    },
+    {
+      "pattern": "slow",
+      "seed": 2000011,
+      "sha256": "c7b89c21c5c03081e463dee97110c77ee5e9e6e56a590ac9e4ccef28d06b974a"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000000,
+      "sha256": "3ddebe2df36dbca9458d55f57d8afa1df6b88bf5f5fb88cfa8f073c4d2ae9b68"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000001,
+      "sha256": "a78eb079f80ef84858c0e04e556305e28c3d30a8266014add21681d868236e55"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000002,
+      "sha256": "4365b093dd261137982f2c2f0dcf1bde1d4611fa314d54309370d5fc368df4e1"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000003,
+      "sha256": "2e2c162b2fd5cde70feb3cea1b5d4968a2ee2be2018876612a3310fb72e5b529"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000004,
+      "sha256": "8776b95a30fff2fd0aa07f149fcf21f08afd6f3ce477c2a5afd94993a1dd5b53"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000005,
+      "sha256": "3055876121ba56035472a9ee7fdd60fb0c059551dab44820aec3b058380b3d33"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000006,
+      "sha256": "0329c755be3a2e4b5bd048ea013a81532b9c7f04b41722b193164e0b6fcb99d6"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000007,
+      "sha256": "65352956b5052a1e9e3ec6892ae960f7770cbb771a96dd023caff9c32f1c9702"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000008,
+      "sha256": "7a5f94c3e6f7a0e1d82394e8a68e96d58d73e4e62471630792f1abf8b3709c7c"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000009,
+      "sha256": "a48418ea3f64259a5083e1c56a9b046271732184906bd69597181a9d7d6affaa"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000010,
+      "sha256": "aad0733a5a7babb4deb817adc3785fb4a141df00cfb0800623c0d9ed1827a104"
+    },
+    {
+      "pattern": "fast",
+      "seed": 2000011,
+      "sha256": "ce687bc17c930365b4019a5098263dc801c581129772b201266abd3e5d5bf6a9"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000000,
+      "sha256": "6684c6e242c2140e2a20c76e716e0fd54644226284273f6b68c34e377aed0f9c"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000001,
+      "sha256": "5576e73e810cf8b6770e35d216c07ec92a079407fba322864e38d7a0e42eb262"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000002,
+      "sha256": "fab3ec9d24f6d2cbe43f241784ab4229764b528c9370df6ce5815ac733a21ffc"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000003,
+      "sha256": "5752f3666a1e516a30d776222bf19f71a2849474436821bf65b9547a47f6ce78"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000004,
+      "sha256": "d00c53ff460b15739214e6cd871b0ee3901ac92a37b3115c04fe9c41bbc76bd4"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000005,
+      "sha256": "5dc299e58a696bb0a31d6d6c7b1d41827885ba16f0ef14fb14da487ff9baa2eb"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000006,
+      "sha256": "bfc55a979f9f6bb698ef20109a059d7b2fe70d4d502c737401e8d55e71e8b4c5"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000007,
+      "sha256": "59e145505e424d75f9c051d5aa88d2f0462c53b67760a9b1416fc070db86001b"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000008,
+      "sha256": "b9b02432e37e8869d9fc1f6c9b9d15bbc25e21766f5fd45c6e003e1824f1d784"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000009,
+      "sha256": "109bcbcef0c85ea46bac2e9168c344cd94211e53b1da783c8f87700f16aa556c"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000010,
+      "sha256": "9cab6cd1324e12f6d161739b8b6d0cef7e76bf8c38d0685997f5fa6994fef274"
+    },
+    {
+      "pattern": "circular",
+      "seed": 2000011,
+      "sha256": "00561d4678ff9885322b4f41fb1bdbb527f7e57334cd589ee619145484adf3e0"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000000,
+      "sha256": "be685e0a463b207578703b27ea94a708ba4a5b22fbe75a571569a7097c487738"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000001,
+      "sha256": "fd9c4b0c4e04c7f7f439573595a4a58e8aa504d1a0e93b7626714edc0c5f5219"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000002,
+      "sha256": "e5247e4fe5c5ebbc143995d77d3cb2827dfd42a9464bad55e36661e845444922"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000003,
+      "sha256": "0f34465cff053f13dca1149fc1b3a371db04e3044ea96d69a07daaac9fb62ace"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000004,
+      "sha256": "d77faa45b35d0a1009cbc1d1e3cf001591c99d0deffeea2a7360e78f40bb2fcc"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000005,
+      "sha256": "b5df17165044685b216ab054005d33dc606c421337c2277ede6b6e5f0dc1ad68"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000006,
+      "sha256": "c2008c6b80ed20a7d362834b2b273343a400dce455081e63ee18e104bf001c58"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000007,
+      "sha256": "e24648c3a0e03fb2fd491188a20dbd7be5bb75f6e10a7389092ec83c6808d49e"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000008,
+      "sha256": "4e95c53abb093811d9e8dc3c147947bc5ff06e4638c89839f0884cdb5795ea7a"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000009,
+      "sha256": "4cdc6781dad2e298f5345e5cbe1dddfae75106a5d586ae906cc3123c44c12d99"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000010,
+      "sha256": "457b2d30a1f7aa0712db9b1a73ef550f0581b772e6183aa87f54c477971a8ea1"
+    },
+    {
+      "pattern": "random",
+      "seed": 2000011,
+      "sha256": "4d36dceb2227f78cbf0f98ef74ace6b213f34f3d2cec8e423abea700b451ce2e"
+    }
+  ],
+  "frozen_selection_sha256": "3597d67999c47f12275aca02be70b5893295c0b2a14baaf64d6bd9c6e0e703c8",
+  "test_seeds": [
+    2000000,
+    2000001,
+    2000002,
+    2000003,
+    2000004,
+    2000005,
+    2000006,
+    2000007,
+    2000008,
+    2000009,
+    2000010,
+    2000011
+  ],
+  "steps": 480
+}

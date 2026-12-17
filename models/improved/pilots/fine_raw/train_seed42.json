@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "name": "fine_raw",
+    "lead": 0.0,
+    "reachable": false,
+    "shaping": 0.0
+  },
+  "seed": 42,
+  "alpha": 0.1,
+  "gamma": 0.9,
+  "episodes": 400,
+  "total_schedule_episodes": 400,
+  "steps": 240,
+  "visited_states": 585,
+  "transitions": 96000,
+  "elapsed_seconds": 62.83046840003226,
+  "protocol_sha256": "28201d0f07146909c20e9c51756c8469f7667bff296055ae00c97d88c9981ceb"
+}

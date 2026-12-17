@@ -1,0 +1,68 @@
+test_bounds_and_determinism (test_core.EnvironmentVisionTests.test_bounds_and_determinism) ... ok
+test_controller_cannot_change_trajectory (test_core.EnvironmentVisionTests.test_controller_cannot_change_trajectory) ... ok
+test_detector_and_loss (test_core.EnvironmentVisionTests.test_detector_and_loss) ... ok
+test_motion_compensates_camera (test_core.EnvironmentVisionTests.test_motion_compensates_camera) ... ok
+test_q_update_and_baseline (test_core.EnvironmentVisionTests.test_q_update_and_baseline) ... ok
+test_red_hue_wrap_and_reward (test_core.EnvironmentVisionTests.test_red_hue_wrap_and_reward) ... ok
+test_action_maps_are_permutations_and_reflect (test_improved.ImprovedTests.test_action_maps_are_permutations_and_reflect) ... ok
+test_boundary_correction_and_centre_bins (test_improved.ImprovedTests.test_boundary_correction_and_centre_bins) ... ok
+test_compensation_all_actions_and_reacquisition (test_improved.ImprovedTests.test_compensation_all_actions_and_reacquisition) ... ok
+test_shaping_telescopes_with_terminal_zero (test_improved.ImprovedTests.test_shaping_telescopes_with_terminal_zero) ... ok
+test_terminal_shaping_and_q_update (test_improved.ImprovedTests.test_terminal_shaping_and_q_update) ... ok
+test_disclosed_margin_is_policy_only (test_submission.SubmissionTests.test_disclosed_margin_is_policy_only) ... ok
+test_hash_is_endian_independent (test_submission.SubmissionTests.test_hash_is_endian_independent) ... ok
+test_model_validation_rejects_nonfinite (test_submission.SubmissionTests.test_model_validation_rejects_nonfinite) ... ok
+test_results_and_bad_images_are_explicit_errors (test_submission.SubmissionTests.test_results_and_bad_images_are_explicit_errors) ... ok
+test_saved_replay_and_no_overwrite (test_submission.SubmissionTests.test_saved_replay_and_no_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.508s
+
+OK
+
+dependency consistency: exit 0
+No broken requirements found.
+
+
+original smoke: exit 0
+Smoke test passed: training, persistence, both controllers, four patterns.
+
+
+improved deterministic smoke: exit 0
+Improved smoke test passed: deterministic training, save/load, all four patterns.
+
+
+Pygame controls and resizing: exit 0
+Submission UI self-test passed.
+
+
+saved-path replay, 40 episodes: exit 0
+{'passed': True, 'controller_episodes': 40, 'trajectory_seed': 4000000, 'note': 'All four patterns, all controller versions and all training seeds; saved coordinates only.'}
+
+
+model/fairness/preservation audit: exit 0
+{
+  "passed": true,
+  "backup_audit": {
+    "available": true,
+    "backup_files": 127,
+    "preserved_historical_artifacts": 102
+  },
+  "independent_models": 3,
+  "original_alpha_models_loadable": 9,
+  "final_paths": 48,
+  "controller_episodes": 480,
+  "deployment": "Improved RL",
+  "policy_trial_promoted": false,
+  "checks": [
+    "historical results preserved when archives available",
+    "baseline hash unchanged",
+    "frozen model/policy/protocol hashes",
+    "all test paths saved and paired",
+    "all 3 training seeds retained",
+    "summary reconstructed from every raw row",
+    "predeclared default selection gate",
+    "UI and saved-path replay tests passed"
+  ]
+}
+

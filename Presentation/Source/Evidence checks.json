@@ -1,0 +1,13 @@
+{
+  "slides": 17,
+  "notes_verified": 17,
+  "planned_seconds": 520,
+  "calculations": {
+    "error_reduction_percent": 8.37792362166119,
+    "loss_reduction_percent": 80.2927927927928,
+    "reward_increase_percent": 12.688489099925564,
+    "movement_increase_percent": 104.04680214656463,
+    "success_drop_pts": 4.580439814814813,
+    "trial_movement_reduction_percent": 1.7353625937742676
+  }
+}

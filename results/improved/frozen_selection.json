@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "name": "potential_shaping",
+    "lead": 1.0,
+    "reachable": true,
+    "shaping": 1.0
+  },
+  "checkpoint": 1200,
+  "alpha": 0.1,
+  "gamma": 0.9,
+  "training_steps": 360,
+  "validation_summary": {
+    "checkpoint": 1200,
+    "mean_error_px": 65.67186811445531,
+    "success_rate": 0.42482638888888885,
+    "loss_rate": 0.0005208333333333333,
+    "camera_movements": 311.9166666666667,
+    "cumulative_reward": 424.7868154694308
+  },
+  "model_sha256": {
+    "42": "f266605451ecc2917a8bee8acc6673a6f7cf86b8a4b2d9c0e3dd3d6735f2a68a",
+    "123": "9065d2956b52e257b6d6005e1036ba34b8bc5036e2f41f734a29f91b0ce3ffe8",
+    "456": "b33d50923903ee7536bc888a7f2a80a20e3d8accb8e7b17f19d867bc8d1335a1"
+  },
+  "protocol_sha256": "28201d0f07146909c20e9c51756c8469f7667bff296055ae00c97d88c9981ceb",
+  "baseline_sha256": "662145d61280f5287fb55f1eb13a87d67fcd266868b42a000ebf89ba851a9e6c",
+  "test_evaluated": false,
+  "note": "Selected solely on validation; committed before final test evaluation."
+}

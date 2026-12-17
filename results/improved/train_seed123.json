@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "name": "potential_shaping",
+    "lead": 1.0,
+    "reachable": true,
+    "shaping": 1.0
+  },
+  "seed": 123,
+  "alpha": 0.1,
+  "gamma": 0.9,
+  "episodes": 1200,
+  "total_schedule_episodes": 1200,
+  "steps": 360,
+  "visited_states": 652,
+  "transitions": 432000,
+  "elapsed_seconds": 398.833371500019,
+  "protocol_sha256": "28201d0f07146909c20e9c51756c8469f7667bff296055ae00c97d88c9981ceb"
+}

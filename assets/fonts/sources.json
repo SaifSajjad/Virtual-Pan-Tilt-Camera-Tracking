@@ -1,0 +1,42 @@
+[
+  {
+    "file": "SpaceGrotesk.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
+    "bytes": 136676
+  },
+  {
+    "file": "SpaceGrotesk-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt",
+    "bytes": 4495
+  },
+  {
+    "file": "SpaceMono-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/SpaceMono-Regular.ttf",
+    "bytes": 99356
+  },
+  {
+    "file": "SpaceMono-Bold.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/SpaceMono-Bold.ttf",
+    "bytes": 98232
+  },
+  {
+    "file": "SpaceMono-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/OFL.txt",
+    "bytes": 4392
+  },
+  {
+    "file": "Ubuntu-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntu/Ubuntu-Regular.ttf",
+    "bytes": 351884
+  },
+  {
+    "file": "Ubuntu-Medium.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntu/Ubuntu-Medium.ttf",
+    "bytes": 339360
+  },
+  {
+    "file": "Ubuntu-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntu/UFL.txt",
+    "bytes": 4673
+  }
+]

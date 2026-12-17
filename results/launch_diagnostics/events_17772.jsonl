@@ -1,0 +1,97 @@
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1522, 234], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1461, 280], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1816, 230], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1732, 314], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1829, 199], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1742, 341], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1664, 173], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1679, 133], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1832, 214], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1736, 388], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1682, 124], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1528, 313], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1667, 134], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1817, 324], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1691, 134], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1542, 217], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1443, 304], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1685, 129], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1535, 211], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1455, 347], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1678, 140], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1685, 302], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1852, 220], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1772, 343], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1683, 128], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1809, 297], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1535, 240], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1462, 386], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1674, 136], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1600, 318], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1709, 125], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1704, 130], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1840, 129], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1707, 128], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [827, 55], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1000, 575], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1035, 46], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1283, 326], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1283, 326], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1283, 326], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1283, 326], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1256, 46], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1184, 356], "button": 5, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1032, 41], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [668, 52], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1772, 127], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1828, 54], "button": 1, "touch": false, "window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1872, 58], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1845, 47], "button": 1, "touch": false, "window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1856, 92], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1866, 48], "button": 1, "touch": false, "window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "KeyDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073742051, "mod": 1024, "scancode": 227, "window": null}, "key_name": "left meta"}
+{"event": "KeyDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073741894, "mod": 1024, "scancode": 70, "window": null}, "key_name": "print screen"}
+{"event": "KeyUp", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073741894, "mod": 1024, "scancode": 70, "window": null}, "key_name": "print screen"}
+{"event": "KeyUp", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073742051, "mod": 0, "scancode": 227, "window": null}, "key_name": "left meta"}
+{"event": "KeyDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "\u001b", "key": 27, "mod": 0, "scancode": 41, "window": null}, "key_name": "escape"}

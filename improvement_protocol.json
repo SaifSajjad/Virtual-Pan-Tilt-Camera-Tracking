@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "alpha": 0.1,
+  "gamma": 0.9,
+  "training_seeds": [42, 123, 456],
+  "training_trajectory_seed_range": [0, 899999],
+  "validation_seeds": [1100000, 1100001, 1100002, 1100003],
+  "test_seeds": [2000000, 2000001, 2000002, 2000003, 2000004, 2000005, 2000006, 2000007, 2000008, 2000009, 2000010, 2000011],
+  "original_test_seeds_are_not_used_for_selection": true,
+  "pilot_training_seed": 42,
+  "pilot_episodes": 400,
+  "pilot_steps": 240,
+  "validation_steps": 480,
+  "final_steps": 360,
+  "final_checkpoints": [400, 800, 1200],
+  "test_steps": 480,
+  "candidates": [
+    {"name": "fine_raw", "lead": 0.0, "reachable": false, "shaping": 0.0},
+    {"name": "reachable_predictive", "lead": 1.0, "reachable": true, "shaping": 0.0},
+    {"name": "potential_shaping", "lead": 1.0, "reachable": true, "shaping": 1.0}
+  ],
+  "exploration": "exponential: 0.35 to 0.01, time constant 20 percent of budget; last 20 percent fixed at 0.01",
+  "selection": "lowest validation mean error, then highest success, then lowest loss; all trajectories equally weighted",
+  "duration_selection": "common checkpoint chosen by mean validation error across all three independent training seeds",
+  "benchmark": "original reward, success threshold, metrics, baseline implementation, five 12-pixel actions and camera constraints unchanged",
+  "test_rule": "Freeze selected configuration, checkpoint and all three model hashes before evaluating any new test trajectory. Never use new test results for further tuning."
+}

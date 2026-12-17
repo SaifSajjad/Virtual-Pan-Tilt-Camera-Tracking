@@ -1,0 +1,260 @@
+{
+  "steps": 480,
+  "seeds": [
+    1000000,
+    1000001,
+    1000002,
+    1000003,
+    1000004,
+    1000005,
+    1000006,
+    1000007,
+    1000008,
+    1000009,
+    1000010,
+    1000011
+  ],
+  "trajectories": [
+    {
+      "pattern": "slow",
+      "seed": 1000000,
+      "sha256": "c0abe0e16a4a57e4ac4d2b7262c0407ae15f9001e628a1055c0762bb9789c419"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000001,
+      "sha256": "7caa4632cb118cd876b5a2e778b475aaab81ea4d014e22785a5e33c372fc7718"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000002,
+      "sha256": "ef822525237f5772501442d99d78ff849d50065b97e42305964b2589727d2055"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000003,
+      "sha256": "c8d3c518d47d178615fb69542b61dc804178d556a51f4ff1c71954e42841fe69"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000004,
+      "sha256": "6abebc82b3a90acc936a1604c2e22b276afcccfcfd8b85001f162d23a0268e91"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000005,
+      "sha256": "e86ad59bd323cf7278259e8aa433792d86997cfdd9d1a5a12372a97293483751"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000006,
+      "sha256": "38d5198c4492aef28772eec3851c383876b548a2755fe039a72dcc9bdf7222ff"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000007,
+      "sha256": "698533d8eb448ca2200af29d864dbdabf271c5ec92bac2aa0b491fcca0379ea8"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000008,
+      "sha256": "edb33a342c41def744123722823fb783402dce2d83e93907b4f8f9e22cbdc00e"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000009,
+      "sha256": "2484466fda6f3db14d398f4970fc042c5b28e716f6ad9db210287eb0bc907873"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000010,
+      "sha256": "7fe58ee5d5f45bed9e15f64ca695290bb6368a8b0ba8fdb5fdfa7a1f024e9458"
+    },
+    {
+      "pattern": "slow",
+      "seed": 1000011,
+      "sha256": "5f910cde58a44f2213249a198e9a03e032f7b35445d9078f142b22782b97ed90"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000000,
+      "sha256": "32e03455407c9cc8cea15b0f27c452025ec7379e3ff7d153b938a92bc7a35419"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000001,
+      "sha256": "f6f461ef2f8eea19cdff310528b008a3f536d4d3d5f547278e14e5e8b284f106"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000002,
+      "sha256": "e875bd3d12884244a41b893485aef97fd1b96f2a868a358e8c6ad7d53716a737"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000003,
+      "sha256": "1efdac843dcc204c6ec9602f775919990016f71b7e47f34e91ecf4f824d39eaf"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000004,
+      "sha256": "a229a2ac7099cf353345a4299207a7131962f0b5e56e4ff5f1ab32d020a195e5"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000005,
+      "sha256": "e2ebf3ee6d39e078372abd1b74e7be88c736c20bacbd2fbd264d6eb997d2e5bf"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000006,
+      "sha256": "6ff8bfb4c99424174c59aedea56141b143d7e2e0776ebea968fac81bba3db77d"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000007,
+      "sha256": "d01565fdd3a65ae73aad64c0044a972d346e9d4b0e9c440055053faa03c5b0e2"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000008,
+      "sha256": "df96afb4be3990368ac169905da7b0114a74233c3eece6c5abc6fc16f7b74529"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000009,
+      "sha256": "8eb38799536e5b3f495d1603ad84fcbab400439c63417a4291589b4d48f28c22"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000010,
+      "sha256": "97fd78a2c7e044b71a6d58e97bcbc687d8449ce3a27c4bc504107b10eff7b872"
+    },
+    {
+      "pattern": "fast",
+      "seed": 1000011,
+      "sha256": "2969c8be7f55c2ba59d6489256d2bb24d3d5bda5d9d1f32aac14271d50cdf09e"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000000,
+      "sha256": "2e38a3fc45c2622f9f843d1be59ce677e9dc5baceb2752aa35d9b09b4779a46d"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000001,
+      "sha256": "90e79e8004877e123aa55a87e11358cab087cc83190680dd8cbe18ab02648843"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000002,
+      "sha256": "1dc5ed673c99889bade7d34e3526d9a8b95e66f9b875bcbbbb4b230582958a78"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000003,
+      "sha256": "52fe1875afcf591ade7857260a43984c9142eef90d60ff9b992afecbb55f2663"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000004,
+      "sha256": "cd3bbd54857b8b2c97063a3e4f7f2f9fd9d44802b1baee32731cbb9e546ea57e"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000005,
+      "sha256": "0aba4792bb5e596095fcdc53b1eb98f7f0c79432f546a0b33b24c3da820d2ebe"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000006,
+      "sha256": "19796efc173ce06249e87490841dfc434303738da5577a54c0ba48bf50cf612f"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000007,
+      "sha256": "3080fd6f259037f09c2485a36e7365292326833c04890e4c95a01c3138bf3889"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000008,
+      "sha256": "716cd5ff99dacec8eb1d710f07fd32386042ac50e6e556846236e9b6aab3e754"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000009,
+      "sha256": "576ed3703add440f85ba2d994874cf34e2be6f824ed111af1f90a5508a32e201"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000010,
+      "sha256": "a08a5c091761a7f192e9d781d4098b41867c09b4fa1e83c912d4bf719f7c99aa"
+    },
+    {
+      "pattern": "circular",
+      "seed": 1000011,
+      "sha256": "f29a1883589ffe382a06a9527efb8d1ab47755b1ef897876b68ea8e561ef6995"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000000,
+      "sha256": "a6c55146d58ceeff04897c358a1f1e311294c1fc1bc433a86204c03828d2dbb5"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000001,
+      "sha256": "6eb22191d133182aead94d772731dc83df79f6d197a18adef47567bad61aa9d9"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000002,
+      "sha256": "295bf0486989ee50381080777c9a22d2a43e1597d8ddeea03a1a928685ca40b2"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000003,
+      "sha256": "c90e1c9408b5353e33778972bf1365573b5873a75c91c41c434a750b1a1708fb"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000004,
+      "sha256": "d37f815a93c11e6a6b87de9db6a2c8049c4a51281ad196ce50aaaeb44e6e30c7"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000005,
+      "sha256": "8ed4ec2ce45d81b08980a54dfccbdc86d266a30acafac628cf11d62b91fd3474"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000006,
+      "sha256": "36a6700073d61154f340b2728a414e6a95f22d4e43e80d3d9b750f6ebca5f101"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000007,
+      "sha256": "426eeb22530c51b4829435b2c5bea92d8eeed150d59c3b152d26fa900d2b460d"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000008,
+      "sha256": "2b34b51208e546af5a6d22385504e93a7bdbd3c2dadd982a842bc69dd305a3bf"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000009,
+      "sha256": "81aa3fe538b06d930125e6373240d4f61743e867632b20ac54ea30ce8b9b8664"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000010,
+      "sha256": "2b20d6bd1b02f5a6f244e3ac1d0bf9c7d7d79debffcb1713288008388f83b2d4"
+    },
+    {
+      "pattern": "random",
+      "seed": 1000011,
+      "sha256": "e956c437b8b5e588e085c72f7e94778f2ae2bbcbb8180bbb5d1b5a0e31732f21"
+    }
+  ],
+  "note": "Identical trajectory arrays and initial cameras for every controller."
+}

@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "preservation": {
+    "backup_files": 174,
+    "unchanged_model_and_result_files": 134,
+    "unchanged_control_and_training_source": [
+      "environment.py",
+      "baseline.py",
+      "agent.py",
+      "improved_agent.py",
+      "efficient_policy.py",
+      "ui_data.py",
+      "train.py",
+      "improve.py"
+    ]
+  },
+  "cases": [
+    {
+      "mode": "Baseline",
+      "pattern": "slow",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "fast",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "circular",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "random",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "slow",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "fast",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "circular",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "random",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "slow",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "fast",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "circular",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "random",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "slow",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "fast",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "circular",
+      "steps": 360,
+      "identical_before_after": true
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "random",
+      "steps": 360,
+      "identical_before_after": true
+    }
+  ],
+  "controller_pattern_pairs": 16,
+  "camera_dimensions": [
+    400,
+    300
+  ],
+  "historical_tolerance_px": 40,
+  "default_precision_px": 20,
+  "precision_options_px": [
+    15,
+    20,
+    30,
+    40
+  ],
+  "observations_actions_and_historical_metrics_unchanged": true,
+  "training_performed": false,
+  "note": "Regression rollouts on the demo seed, not a new held-out optimization experiment."
+}

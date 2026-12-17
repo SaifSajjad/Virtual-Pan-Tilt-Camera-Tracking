@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "name": "potential_shaping",
+    "lead": 1.0,
+    "reachable": true,
+    "shaping": 1.0
+  },
+  "validation": {
+    "candidate": "potential_shaping",
+    "mean_error_px": 77.40339075530738,
+    "success_rate": 0.3549479166666667,
+    "loss_rate": 0.03697916666666666,
+    "camera_movements": 271.8125,
+    "cumulative_reward": 336.7582850431511
+  },
+  "protocol_sha256": "28201d0f07146909c20e9c51756c8469f7667bff296055ae00c97d88c9981ceb",
+  "test_evaluated": false
+}

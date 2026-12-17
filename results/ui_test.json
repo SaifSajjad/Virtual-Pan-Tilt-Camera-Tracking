@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "mode": "Baseline",
+      "pattern": "slow",
+      "mean_error_px": 23.329937575822214,
+      "success_rate": 0.8666666666666667,
+      "loss_rate": 0.0,
+      "camera_movements": 24,
+      "movement_commands": 43,
+      "cumulative_reward": 117.16122247270401
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "fast",
+      "mean_error_px": 79.42688422689929,
+      "success_rate": 0.3333333333333333,
+      "loss_rate": 0.0,
+      "camera_movements": 34,
+      "movement_commands": 87,
+      "cumulative_reward": 69.44632167831624
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "circular",
+      "mean_error_px": 39.46518825187821,
+      "success_rate": 0.6333333333333333,
+      "loss_rate": 0.0,
+      "camera_movements": 37,
+      "movement_commands": 60,
+      "cumulative_reward": 99.49253222932387
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "random",
+      "mean_error_px": 18.907088864821823,
+      "success_rate": 1.0,
+      "loss_rate": 0.0,
+      "camera_movements": 48,
+      "movement_commands": 48,
+      "cumulative_reward": 124.35344800866416
+    },
+    {
+      "mode": "RL",
+      "pattern": "slow",
+      "mean_error_px": 101.72558943007755,
+      "success_rate": 0.06666666666666667,
+      "loss_rate": 0.0,
+      "camera_movements": 60,
+      "movement_commands": 60,
+      "cumulative_reward": 51.57878780517208
+    },
+    {
+      "mode": "RL",
+      "pattern": "fast",
+      "mean_error_px": 81.93472021578651,
+      "success_rate": 0.16666666666666666,
+      "loss_rate": 0.0,
+      "camera_movements": 49,
+      "movement_commands": 72,
+      "cumulative_reward": 62.24350072231682
+    },
+    {
+      "mode": "RL",
+      "pattern": "circular",
+      "mean_error_px": 80.59753923421947,
+      "success_rate": 0.16666666666666666,
+      "loss_rate": 0.0,
+      "camera_movements": 55,
+      "movement_commands": 61,
+      "cumulative_reward": 63.604885875680985
+    },
+    {
+      "mode": "RL",
+      "pattern": "random",
+      "mean_error_px": 33.841031790028666,
+      "success_rate": 0.7666666666666667,
+      "loss_rate": 0.0,
+      "camera_movements": 85,
+      "movement_commands": 85,
+      "cumulative_reward": 105.51722855558968
+    }
+  ],
+  "controls": [
+    "mouse mode/pattern/start",
+    "keyboard pause/reset/exit",
+    "episode completion"
+  ]
+}

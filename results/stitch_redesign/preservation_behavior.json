@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "backup_files": 189,
+  "unchanged_historical_artifacts": 144,
+  "protected_source": [
+    "environment.py",
+    "agent.py",
+    "improved_agent.py",
+    "baseline.py",
+    "efficient_policy.py",
+    "vision.py",
+    "precision.py",
+    "ui_data.py",
+    "train.py",
+    "improve.py",
+    "common.py"
+  ],
+  "cases": [
+    {
+      "controller": "Baseline",
+      "motion": "slow",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Baseline",
+      "motion": "fast",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Baseline",
+      "motion": "circular",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Baseline",
+      "motion": "random",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "slow",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "fast",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "circular",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "random",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "slow",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "fast",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "circular",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "random",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "slow",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "fast",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "circular",
+      "steps": 360,
+      "identical": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "random",
+      "steps": 360,
+      "identical": true
+    }
+  ],
+  "training_performed": false
+}

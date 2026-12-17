@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "unit_tests": 16,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "unit_skipped": 0,
+  "checks": [
+    {
+      "name": "dependency consistency",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 0.7511803999077529
+    },
+    {
+      "name": "original smoke",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.2676096999784932
+    },
+    {
+      "name": "improved deterministic smoke",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.700463499990292
+    },
+    {
+      "name": "Pygame controls and resizing",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.7938462999882177
+    },
+    {
+      "name": "saved-path replay, 40 episodes",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 11.467365900054574
+    },
+    {
+      "name": "model/fairness/preservation audit",
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 0.3319586000870913
+    }
+  ],
+  "note": "Actual execution. Native-window visual inspection evidence is stored separately."
+}

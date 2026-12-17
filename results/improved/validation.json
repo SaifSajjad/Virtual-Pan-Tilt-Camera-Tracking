@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "preserved_archive_files": 65,
+  "final_models": 3,
+  "final_test_paths": 48,
+  "final_test_controller_episodes": 336,
+  "selected_checkpoint": 1200,
+  "selected_transitions_per_agent": 432000,
+  "checks": [
+    "original archive hashes intact",
+    "original models/results untouched",
+    "baseline byte-identical",
+    "pixel/action/reward/trajectory equivalence",
+    "disjoint training/validation/new-test splits",
+    "frozen model/protocol hashes",
+    "independent finite Q-tables",
+    "all controllers paired on identical final paths",
+    "summary reconstructed from all raw metrics",
+    "Pygame self-test uses the improved policy"
+  ],
+  "runtime": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "opencv": "4.11.0"
+  }
+}

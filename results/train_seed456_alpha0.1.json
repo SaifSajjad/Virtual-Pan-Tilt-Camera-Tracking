@@ -1,0 +1,11 @@
+{
+  "seed": 456,
+  "alpha": 0.1,
+  "episodes": 300,
+  "steps": 240,
+  "gamma": 0.95,
+  "elapsed_seconds": 101.60373570001684,
+  "visited_states": 724,
+  "algorithm": "tabular Q-learning",
+  "training_seed_upper_bound": 900000
+}

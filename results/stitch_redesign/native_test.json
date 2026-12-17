@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "windowed_client": [
+    1440,
+    900
+  ],
+  "fullscreen_client": [
+    1920,
+    1080
+  ],
+  "geometry": {
+    "monitor": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "work": [
+      0,
+      0,
+      1920,
+      1008
+    ],
+    "dpi": 144
+  },
+  "fullscreen_method": "borderless; no display-mode switch",
+  "F11_and_Escape_verified": true,
+  "restored_window_size": true,
+  "high_resolution_note": "Native evidence uses the actual physical fullscreen_client and DPI; render_* captures are separately labelled offscreen.",
+  "native_outer_bounds": [
+    229,
+    45,
+    1691,
+    1001
+  ],
+  "outer_window_fits_work_area": true
+}

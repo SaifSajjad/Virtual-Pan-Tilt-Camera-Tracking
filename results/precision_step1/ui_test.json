@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "mode": "Baseline",
+      "pattern": "slow",
+      "mean_error_px": 17.502572985155528,
+      "success_rate": 0.9672131147540983,
+      "loss_rate": 0.0,
+      "camera_movements": 19,
+      "movement_commands": 19,
+      "cumulative_reward": 84.70937219162205
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "fast",
+      "mean_error_px": 70.172003973243,
+      "success_rate": 0.5409836065573771,
+      "loss_rate": 0.0,
+      "camera_movements": 23,
+      "movement_commands": 52,
+      "cumulative_reward": 56.21803103052871
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "circular",
+      "mean_error_px": 17.455743437602706,
+      "success_rate": 0.9836065573770492,
+      "loss_rate": 0.0,
+      "camera_movements": 25,
+      "movement_commands": 28,
+      "cumulative_reward": 84.50079860122496
+    },
+    {
+      "mode": "Baseline",
+      "pattern": "random",
+      "mean_error_px": 33.34652995549421,
+      "success_rate": 0.6229508196721312,
+      "loss_rate": 0.0,
+      "camera_movements": 34,
+      "movement_commands": 51,
+      "cumulative_reward": 67.7834466908594
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "slow",
+      "mean_error_px": 45.98645503185645,
+      "success_rate": 0.04918032786885246,
+      "loss_rate": 0.0,
+      "camera_movements": 19,
+      "movement_commands": 19,
+      "cumulative_reward": 49.759304972227014
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "fast",
+      "mean_error_px": 107.32198185338665,
+      "success_rate": 0.0,
+      "loss_rate": 0.0,
+      "camera_movements": 33,
+      "movement_commands": 44,
+      "cumulative_reward": 31.29343642777367
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "circular",
+      "mean_error_px": 40.89392583834244,
+      "success_rate": 0.6557377049180327,
+      "loss_rate": 0.0,
+      "camera_movements": 42,
+      "movement_commands": 42,
+      "cumulative_reward": 67.66188209544445
+    },
+    {
+      "mode": "Original RL",
+      "pattern": "random",
+      "mean_error_px": 85.7084790312987,
+      "success_rate": 0.0,
+      "loss_rate": 0.0,
+      "camera_movements": 52,
+      "movement_commands": 52,
+      "cumulative_reward": 35.927131116363114
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "slow",
+      "mean_error_px": 17.461519424735624,
+      "success_rate": 0.9508196721311475,
+      "loss_rate": 0.0,
+      "camera_movements": 36,
+      "movement_commands": 36,
+      "cumulative_reward": 82.85938926036452
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "fast",
+      "mean_error_px": 72.3504357653631,
+      "success_rate": 0.47540983606557374,
+      "loss_rate": 0.0,
+      "camera_movements": 46,
+      "movement_commands": 46,
+      "cumulative_reward": 54.1664936732514
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "circular",
+      "mean_error_px": 22.655072094280193,
+      "success_rate": 0.9344262295081968,
+      "loss_rate": 0.0,
+      "camera_movements": 38,
+      "movement_commands": 38,
+      "cumulative_reward": 80.9321624089956
+    },
+    {
+      "mode": "Improved RL",
+      "pattern": "random",
+      "mean_error_px": 34.0989291198727,
+      "success_rate": 0.6721311475409836,
+      "loss_rate": 0.0,
+      "camera_movements": 44,
+      "movement_commands": 51,
+      "cumulative_reward": 69.09986129475105
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "slow",
+      "mean_error_px": 17.461519424735624,
+      "success_rate": 0.9508196721311475,
+      "loss_rate": 0.0,
+      "camera_movements": 36,
+      "movement_commands": 36,
+      "cumulative_reward": 82.85938926036452
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "fast",
+      "mean_error_px": 72.3504357653631,
+      "success_rate": 0.47540983606557374,
+      "loss_rate": 0.0,
+      "camera_movements": 46,
+      "movement_commands": 46,
+      "cumulative_reward": 54.1664936732514
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "circular",
+      "mean_error_px": 22.655072094280193,
+      "success_rate": 0.9344262295081968,
+      "loss_rate": 0.0,
+      "camera_movements": 38,
+      "movement_commands": 38,
+      "cumulative_reward": 80.9321624089956
+    },
+    {
+      "mode": "Efficient RL",
+      "pattern": "random",
+      "mean_error_px": 38.742324613463374,
+      "success_rate": 0.5245901639344263,
+      "loss_rate": 0.0,
+      "camera_movements": 41,
+      "movement_commands": 41,
+      "cumulative_reward": 64.26687279431492
+    }
+  ],
+  "precision_options_tested": [
+    15,
+    20,
+    30,
+    40
+  ],
+  "historical_success_radius": 40,
+  "controls": [
+    "all available modes/patterns",
+    "start/pause/resume/reset",
+    "0.5x/1x/2x/4x",
+    "15/20/30/40 px precision (no controller effect)",
+    "resize",
+    "measured results/data sources",
+    "completion/exit"
+  ]
+}

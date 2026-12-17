@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "backup_audit": {
+    "available": true,
+    "backup_files": 127,
+    "preserved_historical_artifacts": 102
+  },
+  "independent_models": 3,
+  "original_alpha_models_loadable": 9,
+  "final_paths": 48,
+  "controller_episodes": 480,
+  "deployment": "Improved RL",
+  "policy_trial_promoted": false,
+  "checks": [
+    "historical results preserved when archives available",
+    "baseline hash unchanged",
+    "frozen model/policy/protocol hashes",
+    "all test paths saved and paired",
+    "all 3 training seeds retained",
+    "summary reconstructed from every raw row",
+    "predeclared default selection gate",
+    "UI and saved-path replay tests passed"
+  ]
+}

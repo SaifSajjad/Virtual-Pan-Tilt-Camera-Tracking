@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "study": "bounded movement-efficiency policy experiment; no additional training",
+  "independent_training_seeds": [42, 123, 456],
+  "validation_seeds": [3000000, 3000001, 3000002, 3000003],
+  "test_seeds": [4000000, 4000001, 4000002, 4000003, 4000004, 4000005, 4000006, 4000007, 4000008, 4000009, 4000010, 4000011],
+  "steps": 480,
+  "movement_margins": [0.05, 0.15, 0.3],
+  "validation_eligibility": "at least 10 percent fewer actual moves than improved RL; error no more than +2 px; success no more than -1 percentage point; loss no more than +0.2 percentage point",
+  "validation_selection": "among eligible policies choose fewest moves, then lowest error; if none qualify, report the candidate minimizing error + 0.03*moves + 100*loss, without eligibility",
+  "promotion_gate": "validation eligible AND fresh-test moves <=90 percent of improved RL, error <= improved RL+2 px, success >= improved RL-0.01, loss <= improved RL+0.002, original reward >= improved RL-10",
+  "default": "keep improved RL unless all predeclared promotion gates pass; never retune after test",
+  "constraints": "baseline, five actions, movement bounds, original benchmark reward and five original metrics unchanged",
+  "training_disclosure": "Reuses frozen version-2 Q-tables from three independent training seeds. The movement margin is a policy-level action-value adjustment, not a newly trained Q-table or potential-based training reward."
+}

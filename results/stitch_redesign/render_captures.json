@@ -1,0 +1,125 @@
+{
+  "captures": [
+    {
+      "file": "render_1280x720_live.png",
+      "size": [
+        1280,
+        720
+      ],
+      "page": "Live Tracking",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1280x720_analytics.png",
+      "size": [
+        1280,
+        720
+      ],
+      "page": "Performance Analytics",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1280x720_comparison.png",
+      "size": [
+        1280,
+        720
+      ],
+      "page": "Model Comparison",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1280x720_information.png",
+      "size": [
+        1280,
+        720
+      ],
+      "page": "Project Information",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1366x768_live.png",
+      "size": [
+        1366,
+        768
+      ],
+      "page": "Live Tracking",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1366x768_analytics.png",
+      "size": [
+        1366,
+        768
+      ],
+      "page": "Performance Analytics",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1366x768_comparison.png",
+      "size": [
+        1366,
+        768
+      ],
+      "page": "Model Comparison",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1366x768_information.png",
+      "size": [
+        1366,
+        768
+      ],
+      "page": "Project Information",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1920x1080_live.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "page": "Live Tracking",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1920x1080_analytics.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "page": "Performance Analytics",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1920x1080_comparison.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "page": "Model Comparison",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    },
+    {
+      "file": "render_1920x1080_information.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "page": "Project Information",
+      "evidence": "offscreen renderer using actual session/recorded data",
+      "dpi": 96
+    }
+  ],
+  "native_display_test": false
+}

@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "controller_episodes": 40,
+  "trajectory_seed": 4000000,
+  "note": "All four patterns, all controller versions and all training seeds; saved coordinates only."
+}

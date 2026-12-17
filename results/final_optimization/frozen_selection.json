@@ -1,0 +1,30 @@
+{
+  "margin": 0.3,
+  "validation_eligible": false,
+  "validation": {
+    "pattern": "all",
+    "controller": "margin_0.3",
+    "episodes": 48,
+    "mean_error_px": 71.24622585634741,
+    "mean_error_px_std": 23.021156045162996,
+    "success_rate": 0.36562500000000003,
+    "success_rate_std": 0.13605720032849902,
+    "loss_rate": 0.0053819444444444435,
+    "loss_rate_std": 0.03198408861830977,
+    "camera_movements": 328.1666666666667,
+    "camera_movements_std": 32.578111260988315,
+    "cumulative_reward": 392.9886025966304,
+    "cumulative_reward_std": 98.953063736061,
+    "direction_reversals": 143.8125,
+    "direction_reversals_std": 53.874028104972055
+  },
+  "protocol_sha256": "d59c8f09e059aaaba63e1498c273037ecb218712f6cf2ea2087dfa7707d9cc2f",
+  "model_sha256": {
+    "42": "f266605451ecc2917a8bee8acc6673a6f7cf86b8a4b2d9c0e3dd3d6735f2a68a",
+    "123": "9065d2956b52e257b6d6005e1036ba34b8bc5036e2f41f734a29f91b0ce3ffe8",
+    "456": "b33d50923903ee7536bc888a7f2a80a20e3d8accb8e7b17f19d867bc8d1335a1"
+  },
+  "baseline_sha256": "662145d61280f5287fb55f1eb13a87d67fcd266868b42a000ebf89ba851a9e6c",
+  "policy_sha256": "c8fea5f16408f1e7927d6665e02828012bf4bab211bf8e16a43ae244f98953ff",
+  "note": "Frozen before creating or observing final test paths. No additional training."
+}

@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "controller": "Baseline",
+      "motion": "slow",
+      "passed": true
+    },
+    {
+      "controller": "Baseline",
+      "motion": "fast",
+      "passed": true
+    },
+    {
+      "controller": "Baseline",
+      "motion": "circular",
+      "passed": true
+    },
+    {
+      "controller": "Baseline",
+      "motion": "random",
+      "passed": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "slow",
+      "passed": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "fast",
+      "passed": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "circular",
+      "passed": true
+    },
+    {
+      "controller": "Original RL",
+      "motion": "random",
+      "passed": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "slow",
+      "passed": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "fast",
+      "passed": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "circular",
+      "passed": true
+    },
+    {
+      "controller": "Improved RL",
+      "motion": "random",
+      "passed": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "slow",
+      "passed": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "fast",
+      "passed": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "circular",
+      "passed": true
+    },
+    {
+      "controller": "Efficient RL",
+      "motion": "random",
+      "passed": true
+    }
+  ],
+  "precision_options": [
+    15,
+    20,
+    30,
+    40
+  ],
+  "controls": [
+    "model/motion dropdowns",
+    "precision",
+    "speed",
+    "start/pause/resume/reset",
+    "four navigation pages",
+    "study/motion filters",
+    "training study",
+    "resize",
+    "F11/Escape",
+    "keyboard shortcuts",
+    "popup dismissal",
+    "completion"
+  ],
+  "actual_live_metrics_checked": true
+}

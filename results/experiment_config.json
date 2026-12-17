@@ -1,0 +1,16 @@
+{
+  "episodes": 300,
+  "steps": 240,
+  "evaluation_steps": 480,
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "alphas": [
+    0.01,
+    0.1,
+    0.5
+  ],
+  "note": "Alpha 0.1 is the preselected main model; no test-based model selection."
+}

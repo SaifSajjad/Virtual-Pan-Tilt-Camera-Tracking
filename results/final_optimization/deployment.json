@@ -1,0 +1,7 @@
+{
+  "default": "Improved RL",
+  "promoted": false,
+  "margin": 0.3,
+  "frozen_selection_sha256": "ca29f8e88bc448adcae593b372ae86cee6ee659450cb3fb20c8f1260a7f489de",
+  "note": "Predeclared gate applied once; no post-test tuning. All candidates remain reported."
+}

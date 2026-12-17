@@ -1,0 +1,26 @@
+test_bounds_and_determinism (test_core.EnvironmentVisionTests.test_bounds_and_determinism) ... ok
+test_controller_cannot_change_trajectory (test_core.EnvironmentVisionTests.test_controller_cannot_change_trajectory) ... ok
+test_detector_and_loss (test_core.EnvironmentVisionTests.test_detector_and_loss) ... ok
+test_motion_compensates_camera (test_core.EnvironmentVisionTests.test_motion_compensates_camera) ... ok
+test_q_update_and_baseline (test_core.EnvironmentVisionTests.test_q_update_and_baseline) ... ok
+test_red_hue_wrap_and_reward (test_core.EnvironmentVisionTests.test_red_hue_wrap_and_reward) ... ok
+test_action_maps_are_permutations_and_reflect (test_improved.ImprovedTests.test_action_maps_are_permutations_and_reflect) ... ok
+test_boundary_correction_and_centre_bins (test_improved.ImprovedTests.test_boundary_correction_and_centre_bins) ... ok
+test_compensation_all_actions_and_reacquisition (test_improved.ImprovedTests.test_compensation_all_actions_and_reacquisition) ... ok
+test_shaping_telescopes_with_terminal_zero (test_improved.ImprovedTests.test_shaping_telescopes_with_terminal_zero) ... ok
+test_terminal_shaping_and_q_update (test_improved.ImprovedTests.test_terminal_shaping_and_q_update) ... ok
+test_bounding_box_uses_actual_irregular_contour (test_precision_step1.PrecisionStep1Tests.test_bounding_box_uses_actual_irregular_contour) ... ok
+test_display_rect_scales_edges_and_does_not_change_camera (test_precision_step1.PrecisionStep1Tests.test_display_rect_scales_edges_and_does_not_change_camera) ... ok
+test_precision_metrics_are_separate_and_monotonic (test_precision_step1.PrecisionStep1Tests.test_precision_metrics_are_separate_and_monotonic) ... ok
+test_signed_unquantized_visual_errors_and_lost_target (test_precision_step1.PrecisionStep1Tests.test_signed_unquantized_visual_errors_and_lost_target) ... ok
+test_tight_contour_box_has_no_padding (test_precision_step1.PrecisionStep1Tests.test_tight_contour_box_has_no_padding) ... ok
+test_disclosed_margin_is_policy_only (test_submission.SubmissionTests.test_disclosed_margin_is_policy_only) ... ok
+test_hash_is_endian_independent (test_submission.SubmissionTests.test_hash_is_endian_independent) ... ok
+test_model_validation_rejects_nonfinite (test_submission.SubmissionTests.test_model_validation_rejects_nonfinite) ... ok
+test_results_and_bad_images_are_explicit_errors (test_submission.SubmissionTests.test_results_and_bad_images_are_explicit_errors) ... ok
+test_saved_replay_and_no_overwrite (test_submission.SubmissionTests.test_saved_replay_and_no_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.366s
+
+OK

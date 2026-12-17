@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "unit_tests": 26,
+  "checks": [
+    {
+      "name": "all unit tests",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "all UI controls",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "native work area and fullscreen",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "native exact-size captures",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "backend preservation and render captures",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "dependency consistency",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "no_training": true,
+  "historical_results_not_regenerated": true,
+  "screenshots": "Native client/fullscreen images and separately labelled offscreen renders are included."
+}

@@ -1,0 +1,76 @@
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"pos": [1244, 123], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"pos": [1392, 48], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 1080], "details": {"pos": [813, 57], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 1080], "details": {"pos": [1062, 57], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 1080], "details": {"pos": [1296, 57], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 1080], "details": {"pos": [1866, 54], "button": 1, "touch": false, "window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1440, 900], "details": {"pos": [1437, 897], "button": 1, "touch": false, "window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [603, 51], "button": 1, "touch": false, "window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "KeyDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073741894, "mod": 0, "scancode": 70, "window": null}, "key_name": "print screen"}
+{"event": "KeyUp", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073741894, "mod": 0, "scancode": 70, "window": null}, "key_name": "print screen"}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1840, 44], "button": 1, "touch": false, "window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "KeyDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"unicode": "\u001b", "key": 27, "mod": 0, "scancode": 41, "window": null}, "key_name": "escape"}
+{"event": "KeyUp", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "\u001b", "key": 27, "mod": 0, "scancode": 41, "window": null}, "key_name": "escape"}
+{"event": "KeyDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073741894, "mod": 0, "scancode": 70, "window": null}, "key_name": "print screen"}
+{"event": "KeyUp", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"unicode": "", "key": 1073741894, "mod": 0, "scancode": 70, "window": null}, "key_name": "print screen"}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1868, 50], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": false, "client": [1890, 944], "details": {"pos": [1840, 52], "button": 1, "touch": false, "window": null}}
+{"event": "VideoResize", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"size": [1920, 974], "w": 1920, "h": 974}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1872, 143], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1334, 320], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1565, 220], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1497, 275], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1716, 137], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1784, 313], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1842, 328], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1529, 223], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1454, 330], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1822, 213], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1760, 351], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1710, 134], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1799, 211], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1735, 399], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1716, 139], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1628, 330], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1767, 218], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1739, 361], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1704, 138], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1858, 329], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1520, 228], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1487, 360], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1709, 136], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1532, 223], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1491, 398], "button": 1, "touch": false, "window": null}}
+{"event": "MouseButtonDown", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"pos": [1703, 147], "button": 1, "touch": false, "window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusGained", "focused": true, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}
+{"event": "WindowFocusLost", "focused": false, "fullscreen": true, "client": [1920, 974], "details": {"window": null}}

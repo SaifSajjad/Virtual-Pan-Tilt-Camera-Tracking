@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "zip_name": "Virtual_Pan_Tilt_Camera_Tracking_Candidate.zip",
+  "files": 143,
+  "manifest_hashes_verified": 142,
+  "excluded_backups_caches_environments": true,
+  "tested_from_extracted_copy": true,
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "passed": true,
+      "output": "test_bounds_and_determinism (test_core.EnvironmentVisionTests.test_bounds_and_determinism) ... ok\ntest_controller_cannot_change_trajectory (test_core.EnvironmentVisionTests.test_controller_cannot_change_trajectory) ... ok\ntest_detector_and_loss (test_core.EnvironmentVisionTests.test_detector_and_loss) ... ok\ntest_motion_compensates_camera (test_core.EnvironmentVisionTests.test_motion_compensates_camera) ... ok\ntest_q_update_and_baseline (test_core.EnvironmentVisionTests.test_q_update_and_baseline) ... ok\ntest_red_hue_wrap_and_reward (test_core.EnvironmentVisionTests.test_red_hue_wrap_and_reward) ... ok\ntest_action_maps_are_permutations_and_reflect (test_improved.ImprovedTests.test_action_maps_are_permutations_and_reflect) ... ok\ntest_boundary_correction_and_centre_bins (test_improved.ImprovedTests.test_boundary_correction_and_centre_bins) ... ok\ntest_compensation_all_actions_and_reacquisition (test_improved.ImprovedTests.test_compensation_all_actions_and_reacquisition) ... ok\ntest_shaping_telescopes_with_terminal_zero (test_improved.ImprovedTests.test_shaping_telescopes_with_terminal_zero) ... ok\ntest_terminal_shaping_and_q_update (test_improved.ImprovedTests.test_terminal_shaping_and_q_update) ... ok\ntest_disclosed_margin_is_policy_only (test_submission.SubmissionTests.test_disclosed_margin_is_policy_only) ... ok\ntest_hash_is_endian_independent (test_submission.SubmissionTests.test_hash_is_endian_independent) ... ok\ntest_model_validation_rejects_nonfinite (test_submission.SubmissionTests.test_model_validation_rejects_nonfinite) ... ok\ntest_results_and_bad_images_are_explicit_errors (test_submission.SubmissionTests.test_results_and_bad_images_are_explicit_errors) ... ok\ntest_saved_replay_and_no_overwrite (test_submission.SubmissionTests.test_saved_replay_and_no_overwrite) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 0.536s\n\nOK\n"
+    },
+    {
+      "command": "python demo.py --self-test",
+      "exit_code": 0,
+      "passed": true,
+      "output": "Submission UI self-test passed.\n"
+    },
+    {
+      "command": "python verify_submission.py",
+      "exit_code": 0,
+      "passed": true,
+      "output": "{\n  \"passed\": true,\n  \"backup_audit\": {\n    \"available\": false,\n    \"note\": \"Clean package excludes backups; working-tree audit is recorded separately.\"\n  },\n  \"independent_models\": 3,\n  \"original_alpha_models_loadable\": 9,\n  \"final_paths\": 48,\n  \"controller_episodes\": 480,\n  \"deployment\": \"Improved RL\",\n  \"policy_trial_promoted\": false,\n  \"checks\": [\n    \"historical results preserved when archives available\",\n    \"baseline hash unchanged\",\n    \"frozen model/policy/protocol hashes\",\n    \"all test paths saved and paired\",\n    \"all 3 training seeds retained\",\n    \"summary reconstructed from every raw row\",\n    \"predeclared default selection gate\",\n    \"UI and saved-path replay tests passed\"\n  ]\n}\n"
+    },
+    {
+      "command": "python demo.py --frames 3 --results",
+      "exit_code": 0,
+      "passed": true,
+      "output": ""
+    }
+  ]
+}

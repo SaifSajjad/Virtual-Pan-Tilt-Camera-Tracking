@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "historical": [
+    {
+      "study": "original",
+      "trajectories": 48,
+      "raw_historical_hashes_match": true,
+      "saved_path": "results/submission_qa/replay/original_test_trajectories.npz"
+    },
+    {
+      "study": "improved",
+      "trajectories": 48,
+      "raw_historical_hashes_match": true,
+      "saved_path": "results/submission_qa/replay/improved_test_trajectories.npz"
+    }
+  ],
+  "endian_independent_hash": true,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.2.6",
+  "findings": [
+    "Historical hashes used native-endian float64 bytes without a shape/dtype header.",
+    "New hashes include shape and explicit little-endian float64 C-order values.",
+    "Sin/cos and floating-point arithmetic may vary between platforms or library builds.",
+    "Only this Windows environment was executed; no cross-OS bitwise regeneration claim is made.",
+    "Replay saved coordinate arrays to obtain identical inputs instead of regenerating from seeds.",
+    "NPZ ZIP container bytes/timestamps are not used as semantic trajectory hashes."
+  ]
+}

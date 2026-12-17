@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "models": 9,
+  "main_evaluation_episodes": 192,
+  "alpha_evaluation_episodes": 432,
+  "training_transitions": 648000,
+  "checks": [
+    "finite independent Q-tables",
+    "complete training budgets",
+    "matched alpha training schedules",
+    "disjoint test seeds",
+    "identical paired trajectory hashes",
+    "valid metric rates"
+  ],
+  "runtime": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "opencv": "4.11.0"
+  }
+}

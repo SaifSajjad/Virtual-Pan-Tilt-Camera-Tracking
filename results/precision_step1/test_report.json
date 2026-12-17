@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "unit_tests": 21,
+  "checks": [
+    {
+      "name": "all existing and new unit tests",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "all four patterns and existing UI controls",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "unchanged models, controls and historical scores",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "pinned dependency consistency",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "training_executed": false,
+  "note": "No training, optimization or historical evaluation results were regenerated."
+}
